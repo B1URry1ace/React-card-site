@@ -1,0 +1,79 @@
+/* Макет страницы контактов */
+.contact-layout {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form-card {
+  flex: 2;
+  min-width: 320px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.success-msg {
+  color: #10b981;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Иконки соцсетей */
+.socials-wrapper {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-link:hover {
+  transform: translateY(-5px);
+  color: var(--text-main);
+}
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.vk { background: #0077FF; }
+.tg { background: #2AABEE; }
+.max { background: #0044FF; font-family: sans-serif; }
+
+/* Адаптив для контактов */
+@media (max-width: 768px) {
+  .contact-layout { flex-direction: column; }
+  .form-row { flex-direction: column; gap: 0; }
+  .socials-wrapper { justify-content: center; margin-top: 30px; }
+}
